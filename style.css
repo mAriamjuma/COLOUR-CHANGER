@@ -1,0 +1,24 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.container{
+    width: 100%;
+    min-height: 100vh;
+    background-color: #d6abb4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#Color{
+    margin-bottom:150px ;
+    padding: 20px;
+    background-color: black;
+    color: #fff;
+}
+#click{
+    margin-left: 20px;
+    padding: 10px;
+    cursor: pointer;
+}
